@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./src/output.css" rel="stylesheet">
+  <title>Document</title>
+</head>
+
+<body class="min-h-screen flex flex-col">
+  <div>
+    <main class="flex-1 p-6 max-w-7xl w-full m-auto flex flex-col gap-6">
+      <div class="mb-2 flex justify-between items-center flex-wrap gap-4">
+        <div>
+          <h2 class="font-extrabold text-2xl">Tambah atau Edit Data Alat</h2>
+          <p class="font-medium mt-1">Kelola inventaris dan daftar alat.</p>
+        </div>
+        <a href="data-alat.html"
+          class="w-full p-3 font-bold text-gray-700 hover:text-gray-400 cursor-pointer justify-center items-center gap-2 mt-1 rounded-2xl"
+          style="width: auto; padding: 10px 18px;">
+          <i class="fa-solid fa-plus"></i> Kembali
+        </a>
+      </div>
+
+      <form id="form-product" class="flex-col flex border rounded-2xl">
+        <div class="mx-10 my-5">
+          <span class="font-medium">Nama Alat</span>
+          <input type="text" id="alat-nama" placeholder="Contoh : Sony A55"
+            class="w-full py-2 px-3 border border-black focus:outline-none focus:ring-1 focus:ring-black">
+        </div>
+
+        <!-- DROPDOWN KATEGORI (Di dalam Form) -->
+        <div class="mx-10">
+          <label class="block text-sm font-medium text-gray-700 mb-1">Kategori</label>
+          <select id="category_id" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm bg-white">
+            <option value="" disabled selected>-- Memuat Kategori... --</option>
+          </select>
+        </div>
+
+        <div class="mx-10 my-5">
+          <span class="font-medium">Kondisi</span>
+          <input type="text" id="kond-alat" placeholder="Contoh : Baik"
+            class="w-full py-2 px-2 border border-black focus:outline-none focus:ring-1 focus:ring-black">
+        </div>
+
+        <div class="mx-10 my-5">
+          <span class="font-medium">Stok</span>
+          <input type="number" id="stok-alat" placeholder="Contoh : 10"
+            class="w-full py-2 px-3 border border-black focus:outline-none focus:ring-1 focus:ring-black">
+        </div>
+
+        <div class="mx-10 my-5">
+          <span class="font-medium">Lokasi</span>
+          <input type="text" id="lokasi-alat" placeholder="Contoh : Multimedia"
+            class="w-full py-2 px-3 border border-black focus:outline-none focus:ring-1 focus:ring-black">
+        </div>
+
+        <div class="mx-10 m-5">
+          <button type="submit"
+            class="w-full border border-black p-1 rounded shadow-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none">Simpan
+          </button>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <script src="./js/integrasi.js"></script>
+</body>
+
+</html>
