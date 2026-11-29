@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body class="min-h-screen flex flex-col">
+    <header class="bg-red-800 flex flex-col items-center justify-center p-7">
+        <h2 class="text-amber-100 text-3xl font-extrabold">
+            Peminjaman Alat
+        </h2>
+        <p class="text-amber-100 font-bold">
+            Data Transaksi Peminjaman
+        </p>
+    </header>
+
+    <nav class="bg-white shadow-md">
+        <ul class="flex items-center justify-center m-2">
+            <li><a href="kategori.html" class="text-black mx-3 py-2 hover:text-red-500">Data Kategori</a></li>
+            <li><a href="data-alat.html" class="text-black mx-3 py-2 hover:text-red-500">Data dan Tambah Alat</a></li>
+            <li><a href="peminjaman.html" class="text-white mx-3 py-2 hover:text-white bg-red-500 p-3 rounded-2xl">Peminjaman</a></li>
+            <li><a href="tmbh-peminjaman.html" class="text-black mx-3 py-2 hover:text-red-500">Tambah Peminjaman</a></li>
+        </ul>
+    </nav>
+
+    <nav>
+        <main class="flex-1 p-6 max-w-7xl w-full m-auto flex flex-col gap-6">
+            <div class="mb-2 flex justify-between items-center flex-wrap gap-4">
+                <div>
+                    <h2 class="font-extrabold text-2xl">Data Peminjam</h2>
+                </div>
+            </div>
+
+            <div class="px-5 bg-white border overflow-hidden rounded-2xl">
+                <div class="p-5 border-b-2 border-solid border-white">
+                    <h3 class="text-2xl font-bold flex items-center gap-2">
+                        <i class="fa-solid fa-list-check"></i> Daftar Peminjam Terdaftar
+                    </h3>
+                </div>
+                <div class="overflow-x-auto max-h-96 py-2">
+                    <table class="w-full border-collapse text-left font-bold">
+                        <thead class="bg-white p-4 font-bold">
+                            <tr class="text-center border-gray-300 align-middle">
+                                <th>No</th>
+                                <th>Nama Peminjam</th>
+                                <th>Barang Yang Dipinjam</th>
+                                <th>Kelas</th>
+                                <th>Tanggal Peminjaman</th>
+                                <th>Tanggal Kembali</th>
+                                <th>Jumlah Dipinjam</th>
+                                <th>Status</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="pinjam-list" class="divide-y divide-gray-100">
+                            <tr>
+                                <td colspan="4" class="py-4 px-6 text-center text-gray-500">Memuat data peminjam...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </nav>
+
+    <script src="js/integrasi.js"></script>
+</body>
+</html>
